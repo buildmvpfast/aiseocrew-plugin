@@ -36,6 +36,10 @@ Then sign in to your AI SEO Crew account when the connector asks.
 | `check_page_seo` | Checks a page for search engines and AI crawlers | No |
 | `generate_llms_txt` | Writes an llms.txt file for a site | No |
 
+## Try it on Glama
+
+AI SEO Crew is listed on Glama: [AI SEO Crew on Glama](https://glama.ai/mcp/connectors/com.aiseocrew.www/ai-seo-crew). There you can browse the server's tools, check its quality score and test it online with the [Glama MCP Inspector](https://glama.ai/mcp/inspector) before installing it.
+
 ## Data
 
 The plugin sends the website addresses, keywords and article requests you give it to AI SEO Crew's server at `www.aiseocrew.com`. Publishing sends articles to the platform you connected in your AI SEO Crew account. Nothing else is sent anywhere, and the plugin runs no local code.
