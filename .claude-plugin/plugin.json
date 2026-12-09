@@ -11,5 +11,16 @@
   "homepage": "https://www.aiseocrew.com",
   "repository": "https://github.com/buildmvpfast/aiseocrew-plugin",
   "license": "MIT",
-  "keywords": ["seo", "blog", "content marketing", "keyword research", "wordpress", "shopify", "webflow", "ai search", "llms.txt"]
+  "privacyPolicyUrl": "https://www.aiseocrew.com/privacy",
+  "keywords": [
+    "seo",
+    "blog",
+    "content marketing",
+    "keyword research",
+    "wordpress",
+    "shopify",
+    "webflow",
+    "ai search",
+    "llms.txt"
+  ]
 }
