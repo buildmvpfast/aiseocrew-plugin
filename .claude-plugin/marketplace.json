@@ -1,0 +1,15 @@
+{
+  "name": "aiseocrew",
+  "description": "AI SEO Crew's plugin for running website SEO on autopilot from Claude.",
+  "owner": {
+    "name": "AI SEO Crew",
+    "email": "hello@aiseocrew.com"
+  },
+  "plugins": [
+    {
+      "name": "aiseocrew",
+      "source": "./",
+      "description": "SEO on autopilot: plan keywords from real Google searches, write articles in your site's own style and publish them to your website."
+    }
+  ]
+}

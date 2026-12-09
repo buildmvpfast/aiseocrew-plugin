@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aiseocrew": {
+      "type": "http",
+      "url": "https://www.aiseocrew.com/mcp"
+    }
+  }
+}

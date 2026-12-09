@@ -1,0 +1,15 @@
+{
+  "name": "aiseocrew",
+  "displayName": "AI SEO Crew",
+  "version": "1.0.0",
+  "description": "SEO on autopilot: plan keywords from real Google searches, write articles in your site's own style and publish them to WordPress, Shopify, Webflow, Wix, Framer and more.",
+  "author": {
+    "name": "AI SEO Crew",
+    "email": "hello@aiseocrew.com",
+    "url": "https://www.aiseocrew.com"
+  },
+  "homepage": "https://www.aiseocrew.com",
+  "repository": "https://github.com/buildmvpfast/aiseocrew-plugin",
+  "license": "MIT",
+  "keywords": ["seo", "blog", "content marketing", "keyword research", "wordpress", "shopify", "webflow", "ai search", "llms.txt"]
+}
